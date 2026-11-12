@@ -75,7 +75,7 @@ function respostaSelecionada(opcaoSelecionada) {
 
 function mostraResultado() { 
     caixaPerguntas.textContent = "O veredito da sua jornada..."; 
-    textoResultado.textContent = historiaFinal + "\n\nConclusão: Seja você um entusiasta do progresso digital ou um defensor cauteloso da privacidade, a Inteligência Artificial veio para redesenhar o nosso cotidiano. Longe de ser apenas ficção de cinema ou um bicho de sete cabeças, ela se manifesta de formas sutis no nosso dia a dia. O futuro não é sobre a tecnologia substituir o ser humano, mas sim sobre como escolhemos usar essa inteligência para somar e expandir nossas capacidades. Continue explorando esse novo mundo com criticidade!\n\nParabéns por concluir a sua história! 🤖🚀"; 
+    textoResultado.textContent = historiaFinal;
     caixaAlternativas.textContent = ""; 
 }
 
