@@ -1,86 +1,80 @@
+@import url('https://googleapis.com');
+
 :root {
-  --cor-fundo: #01080E;
-  --cor-principal: #0B0D20;
-  --cor-secundaria: #212333;
-  --cor-destaque: #2BDEFD;
-  --cor-texto: #D7F9FF;
+    --cor-fundo: #01080E;
+    --cor-principal: #0B0D20;
+    --cor-secundaria: #212333;
+    --cor-destaque: #2BDEFD;
+    --cor-texto: #D7F9FF;
 }
 
 body {
-  background-color: var(--cor-fundo);
-  color: var(--cor-texto);
-  font-family: 'Inter', sans-serif; /* Adicionado para deixar a fonte mais limpa */
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-  margin: 0; /* Remove margens padrão do navegador */
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
 }
 
 .caixa-principal {
-  background-color: var(--cor-principal);
-  width: 90%;
-  max-width: 600px; /* Evita que a caixa fique gigante em telas de PC */
-  text-align: center;
-  padding: 30px;
-  border-radius: 8px; /* Deixa os cantos da caixa suavemente arredondados */
-  border: 1px solid var(--cor-secundaria); /* Cria uma borda sutil */
-}
-
-h1 {
-  color: var(--cor-destaque);
-  margin-bottom: 20px;
-}
-
-h1, .caixa-perguntas, .caixa-resultado {
-font-family: ‘Chakra Petch’, sans-serif;
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 30px;
+    border-radius: 20px;
 }
 
 .caixa-perguntas {
-  font-size: 1.2rem;
-  margin-bottom: 20px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
 }
 
-/* Estilização para os botões de alternativas criados pelo JavaScript */
 .caixa-alternativas {
-  display: flex;
-  flex-direction: column;
-  gap: 12px; /* Dá espaço entre um botão e outro */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .caixa-resultado {
-  display: none;
+    display: none;
 }
 
 .caixa-resultado.mostrar {
-  display: block;
+    display: block;
+}
+
+h1 {
+    color: var(--cor-destaque);
+    margin-bottom: 30px;
+}
+
+h1, .caixa-perguntas, .caixa-resultado {
+    font-family: 'Chakra Petch', sans-serif;
 }
 
 button {
-  background-color: var(--cor-secundaria);
-  color: var(--cor-texto);
-  border: 1px solid var(--cor-destaque);
-  padding: 12px;
-  font-size: 1rem;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: all 0.3s ease; /* Efeito suave ao passar o mouse */
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.2s;
 }
 
 button:hover {
-  background-color: var(--cor-destaque);
-  color: var(--cor-fundo); /* Inverte as cores quando o usuário passa o mouse */
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+    transform: scale(1.02);
 }
 
-/* Espaçamento para o texto do resultado final */
 .texto-resultado {
-  font-size: 1rem;
-  line-height: 1.6;
-  white-space: pre-wrap; /* Garante que as quebras de linha (\n) do JS funcionem */
+    font-size: 1.1rem;
+    line-height: 1.6;
 }
-
-@import
-url(‘https://fonts.googleapis.com/css2?family=
-Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;
-1,300;1,400;1,500;1,600;1,700&amp;family=Inter:wght@100;
-200;300;400;500;600;700;800;900&amp;display=swap’);
