@@ -109,7 +109,6 @@ function mostraResultado() {
   textoResultado.textContent = historiaFinal;
   caixaAlternativas.textContent = "";
   caixaResultado.classList.add("mostrar");
-  botaoJogarNovamente.addEventListener("click", jogaNovamente);
 }
 
 function jogaNovamente() {
@@ -118,5 +117,7 @@ function jogaNovamente() {
   caixaResultado.classList.remove("mostrar");
   mostraPergunta();
 }
+
+botaoJogarNovamente.addEventListener("click", jogaNovamente);
 
 mostraPergunta();
